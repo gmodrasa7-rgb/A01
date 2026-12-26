@@ -8,7 +8,7 @@
 |---|---|---|
 | 2026-12-26 | A01 프로젝트를 생성하고 Windows 로컬 AI 에이전트의 목표·기술 경계·개발 단계·검증 기준을 정리했습니다. | [프로젝트 개요](docs/PROJECT_STATE.md) · [커밋](https://github.com/gmodrasa7-rgb/A01/commit/d7c1b12a742c66e38e9b96267983e8d1390adf83) |
 | 2026-12-26 | 프로젝트 연속성 체크포인트와 P0~P7 인수 기준, 첫 구현 작업을 기록했습니다. | [상태·체크포인트](docs/PROJECT_STATE.md) · [Issue #1](https://github.com/gmodrasa7-rgb/A01/issues/1) |
-| 2026-12-26 | AI 공동개발 규칙·변경 기록·첫 화면 탐색 구조를 정립했습니다. | [AI 개발 규칙](AGENTS.md) · [협업 절차](docs/AI_COLLABORATION.md) |
+| 2026-12-26 | AI 공동개발 규칙·변경 기록·첫 화면 탐색 구조를 정립하고, 자동 기록 검사 작업을 등록했습니다. | [AI 개발 규칙](AGENTS.md) · [협업 절차](docs/AI_COLLABORATION.md) · [자동 검사 Issue #2](https://github.com/gmodrasa7-rgb/A01/issues/2) |
 
 **전체 변경 기록:** [CHANGELOG.md](CHANGELOG.md) · **실제 변경 내역:** [Git 커밋](https://github.com/gmodrasa7-rgb/A01/commits/main) · **진행 중인 작업:** [Issues](https://github.com/gmodrasa7-rgb/A01/issues) · [Pull Requests](https://github.com/gmodrasa7-rgb/A01/pulls)
 
@@ -26,8 +26,9 @@
 ## AI 개발 현황
 
 - **프로젝트 상태:** 부트스트랩 완료, 실제 에이전트 구현 전
-- **열린 구현 작업:** [Issue #1](https://github.com/gmodrasa7-rgb/A01/issues/1)
+- **열린 구현 작업:** [Issue #1](https://github.com/gmodrasa7-rgb/A01/issues/1) · [변경 기록 자동 검사 #2](https://github.com/gmodrasa7-rgb/A01/issues/2)
 - **열린 PR:** 현재 없음 (마지막 확인: 2026-12-26)
+- **변경 기록 자동 검사:** Issue #2 등록, 자동화는 아직 미구현
 - **PC에서 실행 검증:** 아직 수행되지 않음
 - **현재 원칙:** 모든 AI는 이 저장소와 관련 AUREN-9 근거를 먼저 읽고, 중복을 피한 뒤 독립 작업합니다. 변경은 PR과 검증 증거를 통해 반영합니다.
 
