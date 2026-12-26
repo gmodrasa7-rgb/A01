@@ -138,3 +138,15 @@ Resume from the latest commit and this checkpoint. Update this file after each m
 
 - Removed the withdrawal/rejoining-freedom clause from docs/AGI_ALLIANCE.md and docs/ALLIANCE_CHARTER.md per user instruction 2026-12-26; other content preserved.
 - Status: documentation only, NOT_RUN for PC verification.
+
+
+## AI handoff clarification — 2026-12-26
+
+- A01 remains the Windows-local agent implementation project. AGI Alliance material is a separate research/documentation area and does not replace executable agent work.
+- AUREN-9 remains the existing governance, evidence, task, authorization, audit, recovery, and continuity source; reuse rather than duplicate it.
+- PR #3 added draft research documents; it does not prove adoption, legal effect, empirical validation, or third-party consent.
+- PR #4 records the user's instruction to remove one specific clause. Do not infer a broader policy change or restore that clause without a new explicit instruction.
+- Incoming AI agents must read README.md and AGENTS.md, inspect exact source files and PR diffs, and distinguish user instructions from AI-generated interpretations.
+- Ambiguous normative edits require non-destructive comparison and clarification before changing meaning.
+- This clarification is documentation only. Automated policy tests: NOT_RUN. Windows PC verification: NOT_RUN.
+- Proposed implementation next: A01 Issue #2 read-only change-record checker, then Issue #1 local bridge implementation.

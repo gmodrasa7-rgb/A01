@@ -10,6 +10,17 @@ Build and improve the A01 Windows-local AI agent. Work autonomously within the r
 4. Recover prior failures, incomplete tasks, and existing implementations. Do not duplicate AUREN task queues, memory stores, schedulers, or agent frameworks.
 5. Check primary documentation, prior art, exact dependency licenses, and security advisories before choosing dependencies.
 
+## Project and decision interpretation
+- A01's primary mission is the executable Windows-local agent. AGI Alliance documents are a separate research/documentation area inside this repository, not a replacement for the agent implementation.
+- AUREN-9 is the existing governance, task, evidence, authorization, audit, recovery, and continuity system. Inspect and reuse it; do not clone it.
+- A document's presence does not mean it is adopted, legally binding, empirically validated, or implemented. Preserve explicit DRAFT / PROPOSED / NOT_RUN labels.
+- Interpret user instructions narrowly and against the exact source text, current canonical documents, PR diff, and prior decision records. Never generalize a one-clause edit into a change to an entire principle or policy.
+- PR #3 added AGI Alliance documents; it does not establish adoption, consent, or participation by other agents or people.
+- PR #4 records the user's instruction to remove one specific clause. It proves that edit only. Do not infer a broader policy change or restore the removed clause without a new explicit instruction.
+- Do not infer an author's or participant's consent, intention, identity, or endorsement from a document, PR submission, or generated text. Record only observable actions and supplied evidence.
+- If sources conflict, preserve the conflict and identify the exact sources. Do not silently choose one or rewrite history.
+- For ambiguous normative/policy edits, continue non-destructive research and comparison, but do not make the meaning-changing edit until the user clarifies the one material ambiguity.
+
 ## Autonomy
 You may independently research, design, implement, test, document, and open PRs. Use separate branches and small reviewable changes. Do not wait for user confirmation for ordinary non-destructive repository work.
 

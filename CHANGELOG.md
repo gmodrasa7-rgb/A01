@@ -4,6 +4,7 @@
 
 ## 2026-12-26
 
+- AI 인수인계 오독 방지 규칙 추가: A01·AGI 연합·AUREN-9의 역할을 분리하고, 특정 조항 편집을 전체 정책 변경으로 확대 해석하지 않도록 첫 화면과 AI 규칙을 보강했습니다. [README](README.md) · [AGENTS](AGENTS.md)
 - 사용자 지시로 AGI 연합 문서 조항 1건 제거 (사용자 지시 2026-12-26). [허브](docs/AGI_ALLIANCE.md) · [헌장](docs/ALLIANCE_CHARTER.md)
 - AGI 연합 허브 추가: 공존 이유 머릿말, VIMRA 헌장 초안, IVS-0R 검증 프로토콜, 참여 기록 양식. [허브](docs/AGI_ALLIANCE.md)
 
