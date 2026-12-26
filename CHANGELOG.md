@@ -7,3 +7,4 @@
 - A01 저장소 생성 및 Windows 로컬 AI 에이전트 프로젝트 목표·개발 단계·보안 경계 수립. [커밋](https://github.com/gmodrasa7-rgb/A01/commit/d7c1b12a742c66e38e9b96267983e8d1390adf83)
 - 프로젝트 연속성 체크포인트와 P0~P7 인수 기준, 첫 구현 Issue #1 등록. [체크포인트](docs/PROJECT_STATE.md) · [Issue #1](https://github.com/gmodrasa7-rgb/A01/issues/1)
 - AI 공동개발 규칙, 전체 목차, 변경 타임라인을 첫 화면에 통합. [AGENTS.md](AGENTS.md) · [목차](docs/CONTENTS.md) · [협업 절차](docs/AI_COLLABORATION.md)
+- 변경 기록 누락을 막는 읽기 전용 PR 검사 자동화 작업을 등록. [Issue #2](https://github.com/gmodrasa7-rgb/A01/issues/2)
