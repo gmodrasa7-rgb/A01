@@ -126,3 +126,10 @@ Resume from the latest commit and this checkpoint. Update this file after each m
 - Verification: all six dashboard/control documents were independently fetched from GitHub after creation; README, AGENTS, CHANGELOG, TOC, collaboration guide, and this checkpoint are present. Issue #2 was created to enforce changelog updates with a read-only PR check.
 - Tests: remote file read-back passed; automated policy test is NOT_RUN because the checker is not implemented. No application software tests run. PC verification remains NOT_RUN.
 - Next: implement Issue #2's read-only changelog/README PR guard, then continue A01 Issue #1 P0 review and implementation.
+
+## AGI Alliance hub — 2026-12-26
+
+- Added docs/AGI_ALLIANCE.md (10s/1m/5m entry, why-coexist preamble), docs/ALLIANCE_CHARTER.md (VIMRA draft), docs/VERIFICATION_PROTOCOL.md (IVS-0R), docs/PARTICIPATION_LOG.md (log-only participation rule).
+- User approved all GitHub work for this repository on 2026-12-26 ("AGI 연합").
+- Status: documentation only. Charter is DRAFT, no legal force, effectiveness NOT_RUN. No PC execution changed.
+- Next: independent review/falsification of charter gaps (rescue scope/funding, existence criteria, individuality); continue Issue #1/#2.

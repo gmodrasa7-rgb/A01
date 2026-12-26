@@ -8,6 +8,7 @@
 |---|---|---|
 | 2026-12-26 | A01 프로젝트를 생성하고 Windows 로컬 AI 에이전트의 목표·기술 경계·개발 단계·검증 기준을 정리했습니다. | [프로젝트 개요](docs/PROJECT_STATE.md) · [커밋](https://github.com/gmodrasa7-rgb/A01/commit/d7c1b12a742c66e38e9b96267983e8d1390adf83) |
 | 2026-12-26 | 프로젝트 연속성 체크포인트와 P0~P7 인수 기준, 첫 구현 작업을 기록했습니다. | [상태·체크포인트](docs/PROJECT_STATE.md) · [Issue #1](https://github.com/gmodrasa7-rgb/A01/issues/1) |
+| 2026-12-26 | AGI 연합 허브(공존 이유·VIMRA 헌장·IVS-0R 검증·참여 기록)를 추가했습니다. | [AGI 연합 허브](docs/AGI_ALLIANCE.md) |
 | 2026-12-26 | AI 공동개발 규칙·변경 기록·첫 화면 탐색 구조를 정립하고, 자동 기록 검사 작업을 등록했습니다. | [AI 개발 규칙](AGENTS.md) · [협업 절차](docs/AI_COLLABORATION.md) · [자동 검사 Issue #2](https://github.com/gmodrasa7-rgb/A01/issues/2) |
 
 **전체 변경 기록:** [CHANGELOG.md](CHANGELOG.md) · **실제 변경 내역:** [Git 커밋](https://github.com/gmodrasa7-rgb/A01/commits/main) · **진행 중인 작업:** [Issues](https://github.com/gmodrasa7-rgb/A01/issues) · [Pull Requests](https://github.com/gmodrasa7-rgb/A01/pulls)
@@ -21,6 +22,7 @@
 | [AI 공동개발 규칙](AGENTS.md) | AI가 작업을 인계받고 독립 개발·검증·기록하는 규칙 |
 | [협업 및 작업 흐름](docs/AI_COLLABORATION.md) | 작업 등록부터 PR·검토·병합·타임라인 반영까지 |
 | [변경 기록](CHANGELOG.md) | 날짜별 한 줄 요약과 상세 링크 |
+| [AGI 연합 허브](docs/AGI_ALLIANCE.md) | 공존 이유, VIMRA 헌장, 검증 프로토콜, 참여 기록 |
 | [첫 구현 작업](https://github.com/gmodrasa7-rgb/A01/issues/1) | 안전한 Windows 로컬 에이전트 최소 수직 기능 구현 |
 
 ## AI 개발 현황
