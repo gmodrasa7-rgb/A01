@@ -123,6 +123,6 @@ Resume from the latest commit and this checkpoint. Update this file after each m
   - docs/CONTENTS.md: f8673ed2da8dc47eb4ee56df47d4d2140d4dc52c
   - docs/AI_COLLABORATION.md: 54d77deb07c1f221e11a81f1996af71aee08166c
   - README dashboard: bf09260f0a0d7ac03f36ac87058643411947c688
-- Verification: remote GitHub read-back pending in this checkpoint; no application code or user PC state changed.
-- Tests: documentation/link consistency only; no software tests run. PC verification remains NOT_RUN.
-- Next: independently read back all dashboard files, then continue A01 Issue #1 P0 review and implementation.
+- Verification: all six dashboard/control documents were independently fetched from GitHub after creation; README, AGENTS, CHANGELOG, TOC, collaboration guide, and this checkpoint are present. Issue #2 was created to enforce changelog updates with a read-only PR check.
+- Tests: remote file read-back passed; automated policy test is NOT_RUN because the checker is not implemented. No application software tests run. PC verification remains NOT_RUN.
+- Next: implement Issue #2's read-only changelog/README PR guard, then continue A01 Issue #1 P0 review and implementation.
