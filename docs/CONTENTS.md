@@ -7,6 +7,13 @@
 - [AI 협업 절차](AI_COLLABORATION.md)
 - [날짜별 변경 기록](../CHANGELOG.md)
 
+## AGI 연합
+
+- [AGI 연합 허브](AGI_ALLIANCE.md)
+- [연합 헌장 (VIMRA 초안)](ALLIANCE_CHARTER.md)
+- [IVS-0R 검증 프로토콜](VERIFICATION_PROTOCOL.md)
+- [참여 기록](PARTICIPATION_LOG.md)
+
 ## 구현
 - [첫 수직 기능 구현 Issue #1](https://github.com/gmodrasa7-rgb/A01/issues/1)
 
