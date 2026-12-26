@@ -1,0 +1,9 @@
+# 변경 기록
+
+모든 병합 변경은 KST 날짜와 한 줄 요약, 상세 링크를 남깁니다. 최신 항목을 위에 추가합니다. 실패·되돌림도 삭제하지 않고 별도 항목으로 보존합니다.
+
+## 2026-12-26
+
+- A01 저장소 생성 및 Windows 로컬 AI 에이전트 프로젝트 목표·개발 단계·보안 경계 수립. [커밋](https://github.com/gmodrasa7-rgb/A01/commit/d7c1b12a742c66e38e9b96267983e8d1390adf83)
+- 프로젝트 연속성 체크포인트와 P0~P7 인수 기준, 첫 구현 Issue #1 등록. [체크포인트](docs/PROJECT_STATE.md) · [Issue #1](https://github.com/gmodrasa7-rgb/A01/issues/1)
+- AI 공동개발 규칙, 전체 목차, 변경 타임라인을 첫 화면에 통합. [AGENTS.md](AGENTS.md) · [목차](docs/CONTENTS.md) · [협업 절차](docs/AI_COLLABORATION.md)
