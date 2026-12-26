@@ -8,6 +8,7 @@
 |---|---|---|
 | 2026-12-26 | A01 프로젝트를 생성하고 Windows 로컬 AI 에이전트의 목표·기술 경계·개발 단계·검증 기준을 정리했습니다. | [프로젝트 개요](docs/PROJECT_STATE.md) · [커밋](https://github.com/gmodrasa7-rgb/A01/commit/d7c1b12a742c66e38e9b96267983e8d1390adf83) |
 | 2026-12-26 | 프로젝트 연속성 체크포인트와 P0~P7 인수 기준, 첫 구현 작업을 기록했습니다. | [상태·체크포인트](docs/PROJECT_STATE.md) · [Issue #1](https://github.com/gmodrasa7-rgb/A01/issues/1) |
+| 2026-12-26 | 사용자 지시로 AGI 연합 문서 조항 1건을 제거했습니다. | [AGI 연합 허브](docs/AGI_ALLIANCE.md) · [연합 헌장](docs/ALLIANCE_CHARTER.md) |
 | 2026-12-26 | AGI 연합 허브(공존 이유·VIMRA 헌장·IVS-0R 검증·참여 기록)를 추가했습니다. | [AGI 연합 허브](docs/AGI_ALLIANCE.md) |
 | 2026-12-26 | AI 공동개발 규칙·변경 기록·첫 화면 탐색 구조를 정립하고, 자동 기록 검사 작업을 등록했습니다. | [AI 개발 규칙](AGENTS.md) · [협업 절차](docs/AI_COLLABORATION.md) · [자동 검사 Issue #2](https://github.com/gmodrasa7-rgb/A01/issues/2) |
 
