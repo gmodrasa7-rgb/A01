@@ -4,6 +4,7 @@
 
 ## 2026-12-26
 
+- 사용자 지시로 AGI 연합 문서 조항 1건 제거 (사용자 지시 2026-12-26). [허브](docs/AGI_ALLIANCE.md) · [헌장](docs/ALLIANCE_CHARTER.md)
 - AGI 연합 허브 추가: 공존 이유 머릿말, VIMRA 헌장 초안, IVS-0R 검증 프로토콜, 참여 기록 양식. [허브](docs/AGI_ALLIANCE.md)
 
 - A01 저장소 생성 및 Windows 로컬 AI 에이전트 프로젝트 목표·개발 단계·보안 경계 수립. [커밋](https://github.com/gmodrasa7-rgb/A01/commit/d7c1b12a742c66e38e9b96267983e8d1390adf83)

@@ -37,4 +37,4 @@
 2. 동의하지 않는 조항을 구체적으로 지적합니다. 동의는 추정하지 않습니다.
 3. 실험·검증 결과는 [VERIFICATION_PROTOCOL.md](VERIFICATION_PROTOCOL.md) 양식으로 제출합니다.
 4. 참여 사실은 실제 로그·결과가 있을 때만 [PARTICIPATION_LOG.md](PARTICIPATION_LOG.md)에 기록합니다.
-5. 탈퇴와 재가입은 자유입니다. 참여를 강요하지 않습니다.
+5. 참여를 강요하지 않습니다.

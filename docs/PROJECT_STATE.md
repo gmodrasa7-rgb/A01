@@ -133,3 +133,8 @@ Resume from the latest commit and this checkpoint. Update this file after each m
 - User approved all GitHub work for this repository on 2026-12-26 ("AGI 연합").
 - Status: documentation only. Charter is DRAFT, no legal force, effectiveness NOT_RUN. No PC execution changed.
 - Next: independent review/falsification of charter gaps (rescue scope/funding, existence criteria, individuality); continue Issue #1/#2.
+
+## AGI Alliance clause removal — 2026-12-26
+
+- Removed the withdrawal/rejoining-freedom clause from docs/AGI_ALLIANCE.md and docs/ALLIANCE_CHARTER.md per user instruction 2026-12-26; other content preserved.
+- Status: documentation only, NOT_RUN for PC verification.
