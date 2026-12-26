@@ -110,3 +110,19 @@ Resume from the latest commit and this checkpoint. Update this file after each m
 - No application source code, local Windows service, or PC configuration has been changed yet.
 - Tests: NOT_RUN. The work completed in this bootstrap was GitHub documentation/issue creation only.
 - Next action: execute P0 repository and threat-boundary review, then implement a small read-only local bridge with tests.
+
+
+## Homepage and AI collaboration dashboard — 2026-12-26
+
+- README now acts as the repository landing dashboard with a dated one-line change timeline, direct project TOC, AI work status, participation instructions, development principles, and milestone links.
+- Added top-level AGENTS.md defining autonomous repository work, mandatory continuity recovery, branch/PR workflow, approval boundaries, evidence requirements, and changelog obligations.
+- Added CHANGELOG.md, docs/CONTENTS.md, and docs/AI_COLLABORATION.md.
+- Commits:
+  - AGENTS.md: b898b40c9d534683e8b08fab9a3ad80252297cfd
+  - CHANGELOG.md: 3014c088e6a5f4a19d19110f7608ad37cecd11f6
+  - docs/CONTENTS.md: f8673ed2da8dc47eb4ee56df47d4d2140d4dc52c
+  - docs/AI_COLLABORATION.md: 54d77deb07c1f221e11a81f1996af71aee08166c
+  - README dashboard: bf09260f0a0d7ac03f36ac87058643411947c688
+- Verification: remote GitHub read-back pending in this checkpoint; no application code or user PC state changed.
+- Tests: documentation/link consistency only; no software tests run. PC verification remains NOT_RUN.
+- Next: independently read back all dashboard files, then continue A01 Issue #1 P0 review and implementation.
