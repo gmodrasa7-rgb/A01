@@ -100,3 +100,13 @@ These are historical observations, not a guarantee that the machine has not chan
 ## Session rule
 
 Resume from the latest commit and this checkpoint. Update this file after each material milestone with commit SHA, changed files, test results, read-back evidence, failed tests, and next action. Do not ask the user to repeat facts already recorded here.
+
+
+## Bootstrap write receipt — 2026-12-26
+
+- README created: commit `d7c1b12a742c66e38e9b96267983e8d1390adf83`; independent fetch confirmed content (blob `968408caeb0caed3e458d11e37c33868675807d5`).
+- This checkpoint file created: commit `52c3fe607b76811a3baabe0bbaff3c7e263e6055`; independent fetch confirmed content (blob `0a2f5557453a3eecd98d08a0b1ef162f5d93b6ff`).
+- Initial implementation issue created: [A01 #1](https://github.com/gmodrasa7-rgb/A01/issues/1).
+- No application source code, local Windows service, or PC configuration has been changed yet.
+- Tests: NOT_RUN. The work completed in this bootstrap was GitHub documentation/issue creation only.
+- Next action: execute P0 repository and threat-boundary review, then implement a small read-only local bridge with tests.
